@@ -18,6 +18,7 @@ export const FACTORS_SOURCE_URL = "https://sctools.tech/api/exbo/items/?category
 export const WEAPON_DAMAGE_KEY = "core.tooltip.stat_name.damage_type.direct";
 export const ARMOR_BULLET_FACTOR_KEY = "stalker.artefact_properties.factor.bullet_dmg_factor";
 export const UPGRADE_STATS_TITLE_KEY = "stalker.tooltip.armor_artefact.info.upgrade_stats";
+export const MAX_SHARP_LEVEL = 15;
 export const FACTOR_PREFIXES = ["stalker.artefact_properties.factor.", "stalker.artefact.properties.factor."] as const;
 export type Polarity = "positive" | "negative" | "neutral";
 export const COLOR_POLARITY: Record<string, Polarity> = {

@@ -159,8 +159,8 @@ function parseItemProperties(infoBlocks: unknown[]): ItemProperties | undefined 
 				if (prop) target.push(prop);
 				continue;
 			}
-			if (el.type !== "numeric") continue;
-			if (block.type !== "addStat" && parseBackpackSpecials(el, out)) continue;
+			if (el.type !== "numeric" && el.type !== "numericVariants") continue;
+			if (block.type !== "addStat" && el.type === "numeric" && parseBackpackSpecials(el, out)) continue;
 			if (!FACTOR_PREFIXES.some((p) => translationOf(el).key.startsWith(p))) {
 				continue;
 			}
