@@ -770,6 +770,11 @@
     "description_ru": "Зачистить 5 логов хрюш."
   },
   {
+    "id": "focus_magician",
+    "name_ru": "Фокусник",
+    "description_ru": "Выдается активным участникам Фокус-Группы"
+  },
+  {
     "id": "for_slaughter",
     "name_ru": "На убой",
     "description_ru": "Принять участие в Королевской Битве"
@@ -1352,7 +1357,7 @@
   {
     "id": "new_year_small_but_mighty",
     "name_ru": "Маленький, да удаленький",
-    "description_ru": "Дойти до финальный позы снеговика"
+    "description_ru": "Дойти до финальной позы снеговика"
   },
   {
     "id": "new_year_snow_kamikaze",
@@ -1383,6 +1388,11 @@
     "id": "no_capitulation",
     "name_ru": "Капитуляция не сегодня",
     "description_ru": "Не дать РККА захватить мост, играя за Вермахт"
+  },
+  {
+    "id": "not_a_feature_but_a_bug",
+    "name_ru": "Фич нет, это все баги",
+    "description_ru": "Да кто такие эти ваши тестировщики"
   },
   {
     "id": "not_mammoth",
@@ -2205,13 +2215,28 @@
     "description_ru": "Подарить 100 Таинственных подарков"
   },
   {
+    "id": "santa_claus_2026",
+    "name_ru": "Дед Мороз 2026",
+    "description_ru": "Подарить 100 Таинственных подарков"
+  },
+  {
     "id": "santa_claus_assistant_2025",
     "name_ru": "Помощник Деда Мороза 2025",
     "description_ru": "Подарить 10 Таинственных подарков"
   },
   {
+    "id": "santa_claus_assistant_2026",
+    "name_ru": "Помощник Деда Мороза 2026",
+    "description_ru": "Подарить 10 Таинственных подарков"
+  },
+  {
     "id": "santa_claus_favorite_2025",
     "name_ru": "Любимчик Деда Мороза 2025",
+    "description_ru": "Получить 100 Таинственных подарков"
+  },
+  {
+    "id": "santa_claus_favorite_2026",
+    "name_ru": "Любимчик Деда Мороза 2026",
     "description_ru": "Получить 100 Таинственных подарков"
   },
   {
@@ -2268,6 +2293,11 @@
     "id": "silktouch",
     "name_ru": "Шелковое касание",
     "description_ru": "Успешно применить 100 апгрейдов для оружия или брони"
+  },
+  {
+    "id": "sneak_peek",
+    "name_ru": "Одним глазком",
+    "description_ru": "Выдается активным участникам Комьюнити-Тестирования"
   },
   {
     "id": "sovhoz_explored",
@@ -2580,6 +2610,11 @@
     "description_ru": "Взять 500 предметов с баз"
   },
   {
+    "id": "through_hell_and_high_water",
+    "name_ru": "Сквозь огонь и воду",
+    "description_ru": "Заполнил отчетов столько, сколько налоговой и не снилось"
+  },
+  {
     "id": "through_zone",
     "name_ru": "Через всю ЧЗО",
     "description_ru": "Пройти 30 километров"
@@ -2677,6 +2712,11 @@
   {
     "id": "unpacker_2025",
     "name_ru": "Распаковщик 2025",
+    "description_ru": "Получить 10 Таинственных подарков"
+  },
+  {
+    "id": "unpacker_2026",
+    "name_ru": "Распаковщик 2026",
     "description_ru": "Получить 10 Таинственных подарков"
   },
   {

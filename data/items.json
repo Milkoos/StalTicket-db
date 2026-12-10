@@ -1094,6 +1094,38 @@
     }
   },
   {
+    "id": "1pnr",
+    "type": "container",
+    "category": "container",
+    "name_ru": "Контейнер «Колчан»",
+    "rarity": "RANK_MASTER",
+    "item_properties": {
+      "inner_protection": 78.5,
+      "effectiveness": 101,
+      "slots": 5,
+      "main": [
+        {
+          "key": "speed_modifier",
+          "value": 3,
+          "polarity": "positive",
+          "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "max_weight_bonus",
+          "value": 20,
+          "polarity": "positive",
+          "name_ru": "Переносимый вес"
+        },
+        {
+          "key": "artefakt_heal",
+          "value": 1,
+          "polarity": "positive",
+          "name_ru": "Периодическое лечение"
+        }
+      ]
+    }
+  },
+  {
     "id": "1r731",
     "type": "weapon",
     "category": "assault_rifle",
@@ -2464,6 +2496,101 @@
     }
   },
   {
+    "id": "2ovo6",
+    "type": "armor",
+    "category": "combined",
+    "name_ru": "Бронекостюм «Барс»",
+    "rarity": "RANK_LEGEND",
+    "item_properties": {
+      "main": [
+        {
+          "key": "speed_modifier",
+          "value": 10,
+          "polarity": "positive",
+          "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "sprint_speed_modifier",
+          "value": 2,
+          "polarity": "positive",
+          "name_ru": "Скорость бега"
+        },
+        {
+          "key": "max_weight_bonus",
+          "value": 24,
+          "polarity": "positive",
+          "name_ru": "Переносимый вес"
+        },
+        {
+          "key": "bleeding_accumulation",
+          "value": -10,
+          "polarity": "positive",
+          "name_ru": "Кровотечение"
+        },
+        {
+          "key": "tear_dmg_factor",
+          "value": 134,
+          "polarity": "neutral",
+          "name_ru": "Защита от разрыва"
+        },
+        {
+          "key": "explosion_dmg_factor",
+          "value": 116,
+          "polarity": "neutral",
+          "name_ru": "Защита от взрыва"
+        },
+        {
+          "key": "electra_dmg_factor",
+          "value": 150,
+          "polarity": "neutral",
+          "name_ru": "Электрозащита"
+        },
+        {
+          "key": "burn_dmg_factor",
+          "value": 150,
+          "polarity": "neutral",
+          "name_ru": "Защита от огня"
+        },
+        {
+          "key": "chemical_burn_dmg_factor",
+          "value": 150,
+          "polarity": "neutral",
+          "name_ru": "Химзащита"
+        },
+        {
+          "key": "radiation_protection",
+          "value": 300,
+          "polarity": "neutral",
+          "name_ru": "Защита от радиации"
+        },
+        {
+          "key": "thermal_protection",
+          "value": 200,
+          "polarity": "neutral",
+          "name_ru": "Защита от температуры"
+        },
+        {
+          "key": "biological_protection",
+          "value": 300,
+          "polarity": "neutral",
+          "name_ru": "Защита от биозаражения"
+        },
+        {
+          "key": "psycho_protection",
+          "value": 300,
+          "polarity": "neutral",
+          "name_ru": "Защита от пси-излучения"
+        },
+        {
+          "key": "bleeding_protection",
+          "value": 40,
+          "polarity": "neutral",
+          "name_ru": "Защита от кровотечения"
+        }
+      ]
+    }
+  },
+  {
     "id": "2ovr0",
     "type": "armor",
     "category": "scientist",
@@ -3461,7 +3588,7 @@
     "id": "4q17r",
     "type": "weapon",
     "category": "sniper_rifle",
-    "name_ru": "ПТРД-М (А)",
+    "name_ru": "ПТРД (А)",
     "rarity": "RANK_MASTER",
     "item_properties": {
       "main": [
@@ -4673,7 +4800,7 @@
     "id": "5ln40",
     "type": "weapon",
     "category": "assault_rifle",
-    "name_ru": "LR-300",
+    "name_ru": "LR-300 SG",
     "rarity": "RANK_MASTER",
     "item_properties": {
       "main": [
@@ -9408,6 +9535,23 @@
         {
           "key": "speed_modifier",
           "value": -4.000002,
+          "polarity": "negative",
+          "name_ru": "Скорость передвижения"
+        }
+      ]
+    }
+  },
+  {
+    "id": "g4m6p",
+    "type": "weapon",
+    "category": "sniper_rifle",
+    "name_ru": "ПТРД",
+    "rarity": "RANK_MASTER",
+    "item_properties": {
+      "main": [
+        {
+          "key": "speed_modifier",
+          "value": -14.999998,
           "polarity": "negative",
           "name_ru": "Скорость передвижения"
         }
@@ -22965,6 +23109,23 @@
           ],
           "name_ru": "Урон",
           "polarity": "neutral"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zz2dn",
+    "type": "weapon",
+    "category": "assault_rifle",
+    "name_ru": "LR-300",
+    "rarity": "RANK_MASTER",
+    "item_properties": {
+      "main": [
+        {
+          "key": "speed_modifier",
+          "value": -1.9999981,
+          "polarity": "negative",
+          "name_ru": "Скорость передвижения"
         }
       ]
     }
