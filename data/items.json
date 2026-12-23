@@ -44,8 +44,8 @@
         },
         {
           "key": "bleeding_accumulation",
-          "min": -0.3,
-          "max": -0.25,
+          "min": -6,
+          "max": -5,
           "name_ru": "Кровотечение"
         }
       ]
@@ -236,30 +236,36 @@
     "item_properties": {
       "main": [
         {
+          "key": "speed_modifier",
+          "value": 1,
+          "polarity": "positive",
+          "name_ru": "Скорость передвижения"
+        },
+        {
           "key": "max_weight_bonus",
-          "value": 5,
+          "value": 7,
           "polarity": "positive",
           "name_ru": "Переносимый вес"
         },
         {
           "key": "bullet_dmg_factor",
           "values": [
-            39,
-            40.27226,
-            41.544514,
-            42.81677,
-            44.089024,
-            47.905792,
-            49.814175,
-            51.722557,
-            53.630943,
-            55.53933,
-            61.137253,
-            63.93622,
-            66.73518,
-            69.53414,
-            72.33311,
-            78
+            42,
+            43.299694,
+            44.599392,
+            45.899082,
+            47.19878,
+            51.097862,
+            53.04741,
+            54.996952,
+            56.94649,
+            58.896034,
+            64.61469,
+            67.47402,
+            70.33336,
+            73.19268,
+            76.05201,
+            84
           ],
           "polarity": "neutral",
           "name_ru": "Пулестойкость"
@@ -320,7 +326,7 @@
         },
         {
           "key": "bleeding_protection",
-          "value": 35,
+          "value": 25,
           "polarity": "neutral",
           "name_ru": "Защита от кровотечения"
         }
@@ -1076,8 +1082,8 @@
       "additional": [
         {
           "key": "radiation_accumulation",
-          "min": -0.88,
-          "max": -0.748,
+          "min": -17.6,
+          "max": -14.96,
           "name_ru": "Радиация"
         },
         {
@@ -1140,8 +1146,8 @@
         },
         {
           "key": "bleeding_accumulation",
-          "min": -0.8,
-          "max": -0.68,
+          "min": -16,
+          "max": -13.6,
           "name_ru": "Кровотечение"
         }
       ]
@@ -1168,6 +1174,13 @@
           "max": 12.4,
           "polarity": "positive",
           "name_ru": "Переносимый вес"
+        },
+        {
+          "key": "bullet_dmg_factor",
+          "min": 2.9750001,
+          "max": 3.5,
+          "polarity": "positive",
+          "name_ru": "Пулестойкость"
         },
         {
           "key": "radiation_accumulation",
@@ -1216,6 +1229,38 @@
       "inner_protection": 95,
       "effectiveness": 132.5,
       "slots": 3
+    }
+  },
+  {
+    "id": "1pnr",
+    "type": "container",
+    "category": "container",
+    "name_ru": "Контейнер «Колчан»",
+    "rarity": "RANK_MASTER",
+    "item_properties": {
+      "inner_protection": 78.5,
+      "effectiveness": 101,
+      "slots": 5,
+      "main": [
+        {
+          "key": "speed_modifier",
+          "value": 3,
+          "polarity": "positive",
+          "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "max_weight_bonus",
+          "value": 20,
+          "polarity": "positive",
+          "name_ru": "Переносимый вес"
+        },
+        {
+          "key": "artefakt_heal",
+          "value": 1,
+          "polarity": "positive",
+          "name_ru": "Периодическое лечение"
+        }
+      ]
     }
   },
   {
@@ -2819,6 +2864,124 @@
     }
   },
   {
+    "id": "2ovo6",
+    "type": "armor",
+    "category": "combined",
+    "name_ru": "Бронекостюм «Барс»",
+    "rarity": "RANK_LEGEND",
+    "item_properties": {
+      "main": [
+        {
+          "key": "speed_modifier",
+          "value": 10,
+          "polarity": "positive",
+          "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "sprint_speed_modifier",
+          "value": 2,
+          "polarity": "positive",
+          "name_ru": "Скорость бега"
+        },
+        {
+          "key": "max_weight_bonus",
+          "value": 24,
+          "polarity": "positive",
+          "name_ru": "Переносимый вес"
+        },
+        {
+          "key": "bleeding_accumulation",
+          "value": -10,
+          "polarity": "positive",
+          "name_ru": "Кровотечение"
+        },
+        {
+          "key": "bullet_dmg_factor",
+          "values": [
+            198,
+            200.72853,
+            203.45706,
+            206.18561,
+            208.91414,
+            217.09976,
+            221.19255,
+            225.28537,
+            229.37817,
+            233.47096,
+            245.47653,
+            251.47931,
+            257.4821,
+            263.4849,
+            269.48767,
+            287.496
+          ],
+          "polarity": "neutral",
+          "name_ru": "Пулестойкость"
+        },
+        {
+          "key": "tear_dmg_factor",
+          "value": 134,
+          "polarity": "neutral",
+          "name_ru": "Защита от разрыва"
+        },
+        {
+          "key": "explosion_dmg_factor",
+          "value": 116,
+          "polarity": "neutral",
+          "name_ru": "Защита от взрыва"
+        },
+        {
+          "key": "electra_dmg_factor",
+          "value": 150,
+          "polarity": "neutral",
+          "name_ru": "Электрозащита"
+        },
+        {
+          "key": "burn_dmg_factor",
+          "value": 150,
+          "polarity": "neutral",
+          "name_ru": "Защита от огня"
+        },
+        {
+          "key": "chemical_burn_dmg_factor",
+          "value": 150,
+          "polarity": "neutral",
+          "name_ru": "Химзащита"
+        },
+        {
+          "key": "radiation_protection",
+          "value": 300,
+          "polarity": "neutral",
+          "name_ru": "Защита от радиации"
+        },
+        {
+          "key": "thermal_protection",
+          "value": 200,
+          "polarity": "neutral",
+          "name_ru": "Защита от температуры"
+        },
+        {
+          "key": "biological_protection",
+          "value": 300,
+          "polarity": "neutral",
+          "name_ru": "Защита от биозаражения"
+        },
+        {
+          "key": "psycho_protection",
+          "value": 300,
+          "polarity": "neutral",
+          "name_ru": "Защита от пси-излучения"
+        },
+        {
+          "key": "bleeding_protection",
+          "value": 40,
+          "polarity": "neutral",
+          "name_ru": "Защита от кровотечения"
+        }
+      ]
+    }
+  },
+  {
     "id": "2ovr0",
     "type": "armor",
     "category": "scientist",
@@ -3539,8 +3702,8 @@
         },
         {
           "key": "bleeding_accumulation",
-          "min": -0.9,
-          "max": -0.765,
+          "min": -18,
+          "max": -15.3,
           "name_ru": "Кровотечение"
         }
       ]
@@ -3687,6 +3850,13 @@
     "item_properties": {
       "main": [
         {
+          "key": "artefakt_heal",
+          "min": 0.17,
+          "max": 0.2,
+          "polarity": "positive",
+          "name_ru": "Периодическое лечение"
+        },
+        {
           "key": "bullet_dmg_factor",
           "min": 8.585001,
           "max": 10.1,
@@ -3740,8 +3910,8 @@
       "main": [
         {
           "key": "regeneration_bonus",
-          "min": 1.785,
-          "max": 2.1,
+          "min": 2.5500002,
+          "max": 3,
           "polarity": "positive",
           "name_ru": "Регенерация здоровья"
         },
@@ -3878,7 +4048,7 @@
     "id": "4q17r",
     "type": "weapon",
     "category": "sniper_rifle",
-    "name_ru": "ПТРД-М (А)",
+    "name_ru": "ПТРД (А)",
     "rarity": "RANK_MASTER",
     "item_properties": {
       "main": [
@@ -4682,8 +4852,8 @@
       "main": [
         {
           "key": "health_bonus",
-          "min": 1.0200001,
-          "max": 1.2,
+          "min": 1.445,
+          "max": 1.7,
           "polarity": "positive",
           "name_ru": "Живучесть"
         },
@@ -4696,8 +4866,8 @@
         },
         {
           "key": "explosion_dmg_factor",
-          "min": 10.795,
-          "max": 12.7,
+          "min": 7.565,
+          "max": 8.9,
           "polarity": "positive",
           "name_ru": "Защита от взрыва"
         },
@@ -4719,8 +4889,8 @@
       "additional": [
         {
           "key": "health_bonus",
-          "min": 0.32,
-          "max": 0.4,
+          "min": 0.48,
+          "max": 0.6,
           "name_ru": "Живучесть"
         },
         {
@@ -4731,8 +4901,8 @@
         },
         {
           "key": "explosion_dmg_factor",
-          "min": 3.54,
-          "max": 4.3,
+          "min": 2.47,
+          "max": 3,
           "name_ru": "Защита от взрыва"
         }
       ]
@@ -5297,7 +5467,7 @@
     "id": "5ln40",
     "type": "weapon",
     "category": "assault_rifle",
-    "name_ru": "LR-300",
+    "name_ru": "LR-300 SG",
     "rarity": "RANK_MASTER",
     "item_properties": {
       "main": [
@@ -5968,8 +6138,8 @@
       "additional": [
         {
           "key": "bleeding_accumulation",
-          "min": -0.8,
-          "max": -0.68,
+          "min": -16,
+          "max": -13.6,
           "name_ru": "Кровотечение"
         },
         {
@@ -6576,8 +6746,8 @@
         },
         {
           "key": "bleeding_accumulation",
-          "min": -1,
-          "max": -0.82,
+          "min": -20,
+          "max": -16.4,
           "name_ru": "Кровотечение"
         },
         {
@@ -6808,6 +6978,12 @@
           "value": 30,
           "polarity": "positive",
           "name_ru": "Переносимый вес"
+        },
+        {
+          "key": "recoil_bonus",
+          "value": -10,
+          "polarity": "positive",
+          "name_ru": "Отдача"
         },
         {
           "key": "bullet_dmg_factor",
@@ -7162,6 +7338,12 @@
           "value": 30,
           "polarity": "positive",
           "name_ru": "Переносимый вес"
+        },
+        {
+          "key": "recoil_bonus",
+          "value": -10,
+          "polarity": "positive",
+          "name_ru": "Отдача"
         },
         {
           "key": "bullet_dmg_factor",
@@ -8755,9 +8937,15 @@
       "main": [
         {
           "key": "speed_modifier",
-          "value": 9,
+          "value": 6.75,
           "polarity": "positive",
           "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "sprint_speed_modifier",
+          "value": 2.25,
+          "polarity": "positive",
+          "name_ru": "Скорость бега"
         },
         {
           "key": "max_weight_bonus",
@@ -9008,8 +9196,8 @@
       "additional": [
         {
           "key": "bleeding_accumulation",
-          "min": -0.2,
-          "max": -0.17,
+          "min": -4,
+          "max": -3.4,
           "name_ru": "Кровотечение"
         },
         {
@@ -9109,32 +9297,32 @@
         },
         {
           "key": "radiation_accumulation",
-          "min": -1.28,
-          "max": -1.088,
+          "min": -25.6,
+          "max": -21.76,
           "name_ru": "Радиация"
         },
         {
           "key": "thermal_accumulation",
-          "min": -1.28,
-          "max": -1.088,
+          "min": -25.6,
+          "max": -21.76,
           "name_ru": "Температура"
         },
         {
           "key": "biological_accumulation",
-          "min": -1.28,
-          "max": -1.088,
+          "min": -25.6,
+          "max": -21.76,
           "name_ru": "Биологическое заражение"
         },
         {
           "key": "psycho_accumulation",
-          "min": -1.28,
-          "max": -1.088,
+          "min": -25.6,
+          "max": -21.76,
           "name_ru": "Пси-излучение"
         },
         {
           "key": "bleeding_accumulation",
-          "min": -1,
-          "max": -0.85,
+          "min": -20,
+          "max": -17,
           "name_ru": "Кровотечение"
         },
         {
@@ -9151,8 +9339,8 @@
         },
         {
           "key": "heal_efficiency",
-          "min": 5.93,
-          "max": 7.2,
+          "min": 5.02,
+          "max": 6.1,
           "name_ru": "Эффективность лечения"
         },
         {
@@ -10058,15 +10246,15 @@
       "main": [
         {
           "key": "tear_dmg_factor",
-          "min": 12.325001,
-          "max": 14.5,
+          "min": 8.585001,
+          "max": 10.1,
           "polarity": "positive",
           "name_ru": "Защита от разрыва"
         },
         {
           "key": "explosion_dmg_factor",
-          "min": 6.375,
-          "max": 7.5,
+          "min": 9.01,
+          "max": 10.6,
           "polarity": "positive",
           "name_ru": "Защита от взрыва"
         },
@@ -10087,14 +10275,14 @@
         },
         {
           "key": "tear_dmg_factor",
-          "min": 4.03,
-          "max": 4.9,
+          "min": 2.796,
+          "max": 3.4,
           "name_ru": "Защита от разрыва"
         },
         {
           "key": "explosion_dmg_factor",
-          "min": 2.06,
-          "max": 2.5,
+          "min": 2.966,
+          "max": 3.6,
           "name_ru": "Защита от взрыва"
         }
       ]
@@ -10456,6 +10644,12 @@
           "name_ru": "Переносимый вес"
         },
         {
+          "key": "recoil_bonus",
+          "value": -15,
+          "polarity": "positive",
+          "name_ru": "Отдача"
+        },
+        {
           "key": "bullet_dmg_factor",
           "values": [
             227,
@@ -10675,6 +10869,23 @@
         {
           "key": "speed_modifier",
           "value": -4.000002,
+          "polarity": "negative",
+          "name_ru": "Скорость передвижения"
+        }
+      ]
+    }
+  },
+  {
+    "id": "g4m6p",
+    "type": "weapon",
+    "category": "sniper_rifle",
+    "name_ru": "ПТРД",
+    "rarity": "RANK_MASTER",
+    "item_properties": {
+      "main": [
+        {
+          "key": "speed_modifier",
+          "value": -14.999998,
           "polarity": "negative",
           "name_ru": "Скорость передвижения"
         }
@@ -11222,6 +11433,12 @@
           "name_ru": "Переносимый вес"
         },
         {
+          "key": "recoil_bonus",
+          "value": -10,
+          "polarity": "positive",
+          "name_ru": "Отдача"
+        },
+        {
           "key": "bullet_dmg_factor",
           "values": [
             166,
@@ -11486,8 +11703,8 @@
         },
         {
           "key": "biological_accumulation",
-          "min": -0.88,
-          "max": -0.748,
+          "min": -17.6,
+          "max": -14.96,
           "name_ru": "Биологическое заражение"
         },
         {
@@ -11631,8 +11848,8 @@
         },
         {
           "key": "bleeding_accumulation",
-          "min": -1,
-          "max": -0.85,
+          "min": -20,
+          "max": -17,
           "name_ru": "Кровотечение"
         }
       ]
@@ -11962,8 +12179,8 @@
         },
         {
           "key": "bleeding_accumulation",
-          "min": -0.3,
-          "max": -0.24,
+          "min": -6,
+          "max": -4.8,
           "name_ru": "Кровотечение"
         },
         {
@@ -12034,8 +12251,8 @@
         },
         {
           "key": "heal_efficiency",
-          "min": 6.12,
-          "max": 7.2,
+          "min": 5.02,
+          "max": 6.1,
           "name_ru": "Эффективность лечения"
         }
       ]
@@ -12135,6 +12352,26 @@
           "max": 1.4,
           "polarity": "positive",
           "name_ru": "Реакция на электричество"
+        }
+      ],
+      "additional": [
+        {
+          "key": "speed_modifier",
+          "min": 0.29,
+          "max": 0.35,
+          "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "regeneration_bonus",
+          "min": 0.425,
+          "max": 0.5,
+          "name_ru": "Регенерация здоровья"
+        },
+        {
+          "key": "electra_dmg_factor",
+          "min": 10.05,
+          "max": 12.2,
+          "name_ru": "Электрозащита"
         }
       ]
     }
@@ -13160,8 +13397,8 @@
         },
         {
           "key": "psycho_accumulation",
-          "min": -1.28,
-          "max": -1.06,
+          "min": -25.6,
+          "max": -21.2,
           "name_ru": "Пси-излучение"
         }
       ]
@@ -13669,9 +13906,15 @@
       "main": [
         {
           "key": "speed_modifier",
-          "value": 12,
+          "value": 6,
           "polarity": "positive",
           "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "sprint_speed_modifier",
+          "value": 6,
+          "polarity": "positive",
+          "name_ru": "Скорость бега"
         },
         {
           "key": "max_weight_bonus",
@@ -14144,8 +14387,8 @@
         },
         {
           "key": "recoil_bonus",
-          "min": 6.46,
-          "max": 7.6,
+          "min": 5.695,
+          "max": 6.7,
           "polarity": "negative",
           "name_ru": "Отдача"
         }
@@ -14273,6 +14516,13 @@
           "max": -5.1000004,
           "polarity": "positive",
           "name_ru": "Кровотечение"
+        },
+        {
+          "key": "recoil_bonus",
+          "min": -2.2,
+          "max": -1.8700001,
+          "polarity": "positive",
+          "name_ru": "Отдача"
         }
       ],
       "additional": [
@@ -14314,8 +14564,8 @@
         },
         {
           "key": "bullet_dmg_factor",
-          "min": 4.42,
-          "max": 5.2,
+          "min": 2.9750001,
+          "max": 3.5,
           "polarity": "positive",
           "name_ru": "Пулестойкость"
         },
@@ -14410,8 +14660,8 @@
       "additional": [
         {
           "key": "bleeding_accumulation",
-          "min": -1,
-          "max": -0.85,
+          "min": -20,
+          "max": -17,
           "name_ru": "Кровотечение"
         },
         {
@@ -14635,6 +14885,20 @@
           "name_ru": "Живучесть"
         },
         {
+          "key": "speed_modifier",
+          "min": 0.2975,
+          "max": 0.35,
+          "polarity": "positive",
+          "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "sprint_speed_modifier",
+          "min": 0.2975,
+          "max": 0.35,
+          "polarity": "positive",
+          "name_ru": "Скорость бега"
+        },
+        {
           "key": "thermal_accumulation",
           "min": -7.6800003,
           "max": -6.5280004,
@@ -14831,8 +15095,8 @@
         },
         {
           "key": "thermal_accumulation",
-          "min": -0.88,
-          "max": -0.748,
+          "min": -17.6,
+          "max": -14.96,
           "name_ru": "Температура"
         }
       ]
@@ -15695,9 +15959,15 @@
       "main": [
         {
           "key": "speed_modifier",
-          "value": 11,
+          "value": 8.25,
           "polarity": "positive",
           "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "sprint_speed_modifier",
+          "value": 2.75,
+          "polarity": "positive",
+          "name_ru": "Скорость бега"
         },
         {
           "key": "max_weight_bonus",
@@ -17112,9 +17382,15 @@
       "main": [
         {
           "key": "speed_modifier",
-          "value": 6,
+          "value": 4,
           "polarity": "positive",
           "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "sprint_speed_modifier",
+          "value": 2,
+          "polarity": "positive",
+          "name_ru": "Скорость бега"
         },
         {
           "key": "max_weight_bonus",
@@ -18088,6 +18364,13 @@
     }
   },
   {
+    "id": "p6r05",
+    "type": "weapon",
+    "category": "submachine_gun",
+    "name_ru": "«Холодный расчет»",
+    "rarity": "RANK_MASTER"
+  },
+  {
     "id": "p6r26",
     "type": "weapon",
     "category": "assault_rifle",
@@ -18609,30 +18892,36 @@
     "item_properties": {
       "main": [
         {
+          "key": "speed_modifier",
+          "value": 1,
+          "polarity": "positive",
+          "name_ru": "Скорость передвижения"
+        },
+        {
           "key": "max_weight_bonus",
-          "value": 5,
+          "value": 7,
           "polarity": "positive",
           "name_ru": "Переносимый вес"
         },
         {
           "key": "bullet_dmg_factor",
           "values": [
-            39,
-            40.27226,
-            41.544514,
-            42.81677,
-            44.089024,
-            47.905792,
-            49.814175,
-            51.722557,
-            53.630943,
-            55.53933,
-            61.137253,
-            63.93622,
-            66.73518,
-            69.53414,
-            72.33311,
-            78
+            42,
+            43.299694,
+            44.599392,
+            45.899082,
+            47.19878,
+            51.097862,
+            53.04741,
+            54.996952,
+            56.94649,
+            58.896034,
+            64.61469,
+            67.47402,
+            70.33336,
+            73.19268,
+            76.05201,
+            84
           ],
           "polarity": "neutral",
           "name_ru": "Пулестойкость"
@@ -18693,7 +18982,7 @@
         },
         {
           "key": "bleeding_protection",
-          "value": 35,
+          "value": 25,
           "polarity": "neutral",
           "name_ru": "Защита от кровотечения"
         }
@@ -19146,8 +19435,8 @@
         },
         {
           "key": "psycho_accumulation",
-          "min": -0.88,
-          "max": -0.748,
+          "min": -17.6,
+          "max": -14.96,
           "name_ru": "Пси-излучение"
         }
       ]
@@ -19207,8 +19496,8 @@
       "additional": [
         {
           "key": "radiation_accumulation",
-          "min": -0.88,
-          "max": -0.748,
+          "min": -17.6,
+          "max": -14.96,
           "name_ru": "Радиация"
         },
         {
@@ -19219,8 +19508,8 @@
         },
         {
           "key": "bleeding_accumulation",
-          "min": -0.4,
-          "max": -0.32,
+          "min": -8,
+          "max": -6.4,
           "name_ru": "Кровотечение"
         }
       ]
@@ -19519,8 +19808,8 @@
       "main": [
         {
           "key": "health_bonus",
-          "min": -2.9,
-          "max": -2.4650002,
+          "min": -3.3,
+          "max": -2.805,
           "polarity": "negative",
           "name_ru": "Живучесть"
         },
@@ -19650,13 +19939,6 @@
     "item_properties": {
       "main": [
         {
-          "key": "stamina_bonus",
-          "min": 12.92,
-          "max": 15.2,
-          "polarity": "positive",
-          "name_ru": "Выносливость"
-        },
-        {
           "key": "sprint_speed_modifier",
           "min": 0.51000005,
           "max": 0.6,
@@ -19664,9 +19946,16 @@
           "name_ru": "Скорость бега"
         },
         {
+          "key": "stamina_regeneration_bonus",
+          "min": 2.0400002,
+          "max": 2.4,
+          "polarity": "positive",
+          "name_ru": "Восстановление выносливости"
+        },
+        {
           "key": "heal_efficiency",
-          "min": 4.335,
-          "max": 5.1,
+          "min": 6.2050004,
+          "max": 7.3,
           "polarity": "positive",
           "name_ru": "Эффективность лечения"
         },
@@ -19683,19 +19972,26 @@
           "max": -3.4,
           "polarity": "positive",
           "name_ru": "Горение"
+        },
+        {
+          "key": "reaction_to_burn",
+          "min": 0.68,
+          "max": 0.8,
+          "polarity": "positive",
+          "name_ru": "Реакция на ожог"
         }
       ],
       "additional": [
         {
-          "key": "stamina_bonus",
-          "min": 4.28,
-          "max": 5.2,
-          "name_ru": "Выносливость"
+          "key": "stamina_regeneration_bonus",
+          "min": 0.658,
+          "max": 0.8,
+          "name_ru": "Восстановление выносливости"
         },
         {
           "key": "heal_efficiency",
-          "min": 4.2,
-          "max": 5.1,
+          "min": 2.059,
+          "max": 2.5,
           "name_ru": "Эффективность лечения"
         },
         {
@@ -19999,9 +20295,15 @@
       "main": [
         {
           "key": "speed_modifier",
-          "value": 12,
+          "value": 9,
           "polarity": "positive",
           "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "sprint_speed_modifier",
+          "value": 3,
+          "polarity": "positive",
+          "name_ru": "Скорость бега"
         },
         {
           "key": "max_weight_bonus",
@@ -21041,18 +21343,18 @@
     "rarity": "RANK_MASTER",
     "item_properties": {
       "inner_protection": 60.000004,
-      "effectiveness": 93,
+      "effectiveness": 95.5,
       "slots": 6,
       "main": [
         {
           "key": "stamina_bonus",
-          "value": 55,
+          "value": 30,
           "polarity": "positive",
           "name_ru": "Выносливость"
         },
         {
           "key": "max_weight_bonus",
-          "value": 40,
+          "value": 45,
           "polarity": "positive",
           "name_ru": "Переносимый вес"
         }
@@ -21362,8 +21664,8 @@
       "additional": [
         {
           "key": "bleeding_accumulation",
-          "min": -0.698,
-          "max": -0.575,
+          "min": -13.96,
+          "max": -11.5,
           "name_ru": "Кровотечение"
         },
         {
@@ -21421,8 +21723,8 @@
       "additional": [
         {
           "key": "psycho_accumulation",
-          "min": -0.88,
-          "max": -0.748,
+          "min": -17.6,
+          "max": -14.96,
           "name_ru": "Пси-излучение"
         },
         {
@@ -21604,16 +21906,16 @@
       ],
       "additional": [
         {
-          "key": "regeneration_bonus",
-          "min": 0.68,
-          "max": 0.8,
-          "name_ru": "Регенерация здоровья"
+          "key": "health_bonus",
+          "min": 0.34,
+          "max": 0.4,
+          "name_ru": "Живучесть"
         },
         {
-          "key": "health_bonus",
-          "min": 0.85,
-          "max": 1,
-          "name_ru": "Живучесть"
+          "key": "regeneration_bonus",
+          "min": 0.51,
+          "max": 0.6,
+          "name_ru": "Регенерация здоровья"
         },
         {
           "key": "stamina_regeneration_bonus",
@@ -21645,6 +21947,13 @@
           "max": 2,
           "polarity": "positive",
           "name_ru": "Регенерация здоровья"
+        },
+        {
+          "key": "bullet_dmg_factor",
+          "min": 3.315,
+          "max": 3.9,
+          "polarity": "positive",
+          "name_ru": "Пулестойкость"
         },
         {
           "key": "biological_accumulation",
@@ -21796,8 +22105,8 @@
       "additional": [
         {
           "key": "psycho_accumulation",
-          "min": -1.28,
-          "max": -1.088,
+          "min": -25.6,
+          "max": -21.76,
           "name_ru": "Пси-излучение"
         },
         {
@@ -24301,6 +24610,13 @@
     "item_properties": {
       "main": [
         {
+          "key": "health_bonus",
+          "min": 0.34,
+          "max": 0.4,
+          "polarity": "positive",
+          "name_ru": "Живучесть"
+        },
+        {
           "key": "max_weight_bonus",
           "min": 7.0550003,
           "max": 8.3,
@@ -24438,6 +24754,13 @@
           "max": 50,
           "polarity": "negative",
           "name_ru": "Радиация"
+        },
+        {
+          "key": "fall_protection",
+          "min": -25,
+          "max": -21.25,
+          "polarity": "negative",
+          "name_ru": "Снижение урона от падения"
         }
       ],
       "additional": [
@@ -24502,8 +24825,8 @@
       "additional": [
         {
           "key": "bleeding_accumulation",
-          "min": -0.3,
-          "max": -0.255,
+          "min": -6,
+          "max": -5.1,
           "name_ru": "Кровотечение"
         },
         {
@@ -24590,8 +24913,8 @@
       "main": [
         {
           "key": "health_bonus",
-          "min": 0.51000005,
-          "max": 0.6,
+          "min": 0.25500003,
+          "max": 0.3,
           "polarity": "positive",
           "name_ru": "Живучесть"
         },
@@ -24667,6 +24990,13 @@
           "max": 13,
           "polarity": "positive",
           "name_ru": "Выносливость"
+        },
+        {
+          "key": "stamina_regeneration_bonus",
+          "min": 1.445,
+          "max": 1.7,
+          "polarity": "positive",
+          "name_ru": "Восстановление выносливости"
         },
         {
           "key": "heal_efficiency",
@@ -25197,8 +25527,8 @@
       "additional": [
         {
           "key": "biological_accumulation",
-          "min": -0.88,
-          "max": -0.748,
+          "min": -17.6,
+          "max": -14.96,
           "name_ru": "Биологическое заражение"
         },
         {
@@ -25548,8 +25878,8 @@
       "additional": [
         {
           "key": "thermal_accumulation",
-          "min": -0.88,
-          "max": -0.35,
+          "min": -17.6,
+          "max": -7,
           "name_ru": "Температура"
         },
         {
@@ -25631,6 +25961,23 @@
           ],
           "name_ru": "Урон",
           "polarity": "neutral"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zz2dn",
+    "type": "weapon",
+    "category": "assault_rifle",
+    "name_ru": "LR-300",
+    "rarity": "RANK_MASTER",
+    "item_properties": {
+      "main": [
+        {
+          "key": "speed_modifier",
+          "value": -1.9999981,
+          "polarity": "negative",
+          "name_ru": "Скорость передвижения"
         }
       ]
     }
@@ -25985,9 +26332,15 @@
       "main": [
         {
           "key": "speed_modifier",
-          "value": 6,
+          "value": 4,
           "polarity": "positive",
           "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "sprint_speed_modifier",
+          "value": 2,
+          "polarity": "positive",
+          "name_ru": "Скорость бега"
         },
         {
           "key": "max_weight_bonus",
@@ -26102,6 +26455,12 @@
           "name_ru": "Переносимый вес"
         },
         {
+          "key": "recoil_bonus",
+          "value": -15,
+          "polarity": "positive",
+          "name_ru": "Отдача"
+        },
+        {
           "key": "bullet_dmg_factor",
           "values": [
             227,
@@ -26197,9 +26556,15 @@
       "main": [
         {
           "key": "speed_modifier",
-          "value": 10,
+          "value": 7.5,
           "polarity": "positive",
           "name_ru": "Скорость передвижения"
+        },
+        {
+          "key": "sprint_speed_modifier",
+          "value": 2.5,
+          "polarity": "positive",
+          "name_ru": "Скорость бега"
         },
         {
           "key": "max_weight_bonus",
@@ -26659,6 +27024,12 @@
           "value": 70,
           "polarity": "positive",
           "name_ru": "Защита от холода"
+        },
+        {
+          "key": "recoil_bonus",
+          "value": -10,
+          "polarity": "positive",
+          "name_ru": "Отдача"
         },
         {
           "key": "bullet_dmg_factor",
